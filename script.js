@@ -38,7 +38,7 @@ function renderProfile(){
           MAHASISWA TEKNIK ELEKTRO
       </div>
 
-        <h1 class="profile-name profile-card-name">${p.name}</h1>
+        <div class="profile-name profile-card-name">${p.name}</div>
 
         <div class="contact profile-contact">
 
